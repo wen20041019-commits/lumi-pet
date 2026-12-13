@@ -1,8 +1,30 @@
-# Lumi · 白色小龙
+# Lumi · Codex 小龙桌宠
+
+Lumi 是一只陪你写代码的 Codex 桌宠。她有一头淡紫色卷发、一双紫眼睛和两只白色小龙角。等你做决定时，她会合起双手歪着头。遇到报错，她会低头沮丧一会儿，再抬起头陪你继续。
 
 ![Lumi 动画预览](assets/Lumi.gif)
 
-[下载 v1.0.0 完整包](https://github.com/wen20041019-commits/lumi-pet/releases/download/v1.0.0/Lumi-v1.0.0.zip) · [透明精灵图](assets/Lumi.png) · [视频](assets/Lumi.mp4)
+[下载 v1.0.1 完整包](https://github.com/wen20041019-commits/lumi-pet/releases/download/v1.0.1/Lumi-v1.0.1.zip) · [透明精灵图](assets/Lumi.png) · [视频](assets/Lumi.mp4)
+
+## 表情与动作
+
+Lumi 有 9 组动画和 16 个视线方向。下面的动图展示了她在不同编程场景中的表情。
+
+| 动图 | 动作 | Lumi 在做什么 |
+| :---: | :---: | --- |
+| ![待机](assets/emotes/idle.gif) | **待机** | 微笑着眨眨眼，安静地陪你写代码。 |
+| ![向右跑](assets/emotes/running-right.gif) | **向右跑** | 笑着迈开步子，卷发一路飘向左边。 |
+| ![向左跑](assets/emotes/running-left.gif) | **向左跑** | 转身向左跑，小翅膀跟着步子轻轻晃动。 |
+| ![挥手](assets/emotes/waving.gif) | **挥手** | 张嘴一笑，举起小手跟你打招呼。 |
+| ![跳跃](assets/emotes/jumping.gif) | **跳跃** | 先蹲下，再张开双臂跳起来，庆祝测试通过。 |
+| ![沮丧](assets/emotes/failed.gif) | **沮丧** | 遇到报错时低下头、闭上眼，再慢慢抬起头。 |
+| ![等待](assets/emotes/waiting.gif) | **等待** | 把双手合在胸前，歪着头等你拿主意。 |
+| ![思考](assets/emotes/running.gif) | **思考** | 手指抵着下巴，垂眼沉思，像在琢磨下一行代码。 |
+| ![检查](assets/emotes/review.gif) | **检查** | 侧着头眯起眼，像在仔细核对刚改过的代码。 |
+
+## 离线试玩
+
+这是桌宠的独立预览版。你可以手动切换表情，网页不会读取 Codex 任务状态。
 
 完整解压 ZIP，双击打开 `index.html`。浏览器可离线播放，无需安装依赖。请保留 assets 文件夹和网页的相对位置。
 
