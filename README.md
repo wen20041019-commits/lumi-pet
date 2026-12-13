@@ -2,7 +2,7 @@
 
 ## [⬇️ 一键下载 Lumi 最新版（ZIP）](https://github.com/wen20041019-commits/lumi-pet/releases/latest/download/Lumi.zip)
 
-登录有仓库访问权限的 GitHub 账号后，点击上方链接即可下载。完整解压后，双击打开 `index.html`。
+点击上方链接即可下载，无需登录。完整解压后，双击打开 `index.html`。
 
 Lumi 是一只陪你写代码的 Codex 桌宠。她有一头淡紫色卷发、一双紫眼睛和两只白色小龙角。等你做决定时，她会合起双手歪着头。遇到报错，她会低头沮丧一会儿，再抬起头陪你继续。
 
