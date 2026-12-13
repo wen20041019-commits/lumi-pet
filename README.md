@@ -1,10 +1,14 @@
 # Lumi · Codex 小龙桌宠
 
+## [⬇️ 一键下载 Lumi 最新版（ZIP）](https://github.com/wen20041019-commits/lumi-pet/releases/latest/download/Lumi.zip)
+
+登录有仓库访问权限的 GitHub 账号后，点击上方链接即可下载。完整解压后，双击打开 `index.html`。
+
 Lumi 是一只陪你写代码的 Codex 桌宠。她有一头淡紫色卷发、一双紫眼睛和两只白色小龙角。等你做决定时，她会合起双手歪着头。遇到报错，她会低头沮丧一会儿，再抬起头陪你继续。
 
 ![Lumi 动画预览](assets/Lumi.gif)
 
-[下载 v1.0.1 完整包](https://github.com/wen20041019-commits/lumi-pet/releases/download/v1.0.1/Lumi-v1.0.1.zip) · [透明精灵图](assets/Lumi.png) · [视频](assets/Lumi.mp4)
+[发布记录](https://github.com/wen20041019-commits/lumi-pet/releases) · [透明精灵图](assets/Lumi.png) · [视频](assets/Lumi.mp4)
 
 ## 表情与动作
 
@@ -26,7 +30,7 @@ Lumi 有 9 组动画和 16 个视线方向。下面的动图展示了她在不�
 
 这是桌宠的独立预览版。你可以手动切换表情，网页不会读取 Codex 任务状态。
 
-完整解压 ZIP，双击打开 `index.html`。浏览器可离线播放，无需安装依赖。请保留 assets 文件夹和网页的相对位置。
+浏览器可离线播放，无需安装依赖。请保留 assets 文件夹和网页的相对位置。
 
 选择动作循环播放，点击小龙可跳跃一次。「环视」按顺序播放 16 个方向，「跟随」根据鼠标或触点位置改变视线。
 
